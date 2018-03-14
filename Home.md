@@ -7,7 +7,7 @@ Activities were held in late 2016 / early 2017 with the intention to amuse and i
 
 ### Schematics is done in Eagle, it is really trivial:
 * ESP 8266 module
-* DC/DC module, so-called "mini-360" from a well-known store (either tune it for 3.3V output or replace variable resistor with 2.2k)
+* DC/DC module, so-called "mini-360" from a well-known store (either tune it for 3.3V output and fix it, or replace variable resistor with 2.2k one)
 * switch and 3 PWM outputs to servo's
 
 [They call it BOM](https://drive.google.com/open?id=1tYXijh2lEjUKmILAgsS0BD3oJTRqAwST)
