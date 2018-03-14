@@ -26,6 +26,8 @@ Unfortunately I can't mention the author of javascript example..
 Briefly, it's about embedded ESP8266 + html with javascript + websocket.
 
 No need to setup any Android/IOS app
+
+_All sources is shared "as is", sorry for this_
   
 
 
