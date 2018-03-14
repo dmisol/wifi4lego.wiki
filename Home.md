@@ -1,0 +1,24 @@
+Hi
+
+Activities were held in late 2016 / early 2017 with the intention to amuse and involve my younger child. PCB layout makes him proud )
+
+[It works](https://drive.google.com/open?id=0B4U9DwsV1R8dekFYT3lqWlJ2TWM)
+
+Schematics is done in Eagle, it is really trivial:
+* ESP 8266 module
+* DC/DC module, so-called "mini-360" from a well-known store (either tune it for 3.3V output or replace variable resistor with 2.2k)
+* switch and 3 PWM outputs to servo's
+
+![They call it BOM](https://drive.google.com/open?id=1tYXijh2lEjUKmILAgsS0BD3oJTRqAwST)
+
+
+Conventional 9g servos were modified to enable 360 degree rotation and imprinted into 3d model.
+
+Enormous amount of time was spent to tune various 3d models with my imperfect printer. Some are git-ed, other lost.
+
+Finally, the software!
+[A perfect http server by Jeroen is at the background](https://github.com/Spritetm)
+Unfortunately I can't mention the author of javascript example..
+  
+
+
