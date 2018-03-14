@@ -20,8 +20,9 @@ Enormous amount of time was spent to tune various 3d models with my imperfect pr
 Some are git-ed, other lost.
 
 ### Finally, the software!
-[A perfect http server by Jeroen is at the background](https://github.com/Spritetm)
-Unfortunately I can't mention the author of javascript example..
+Sources of inspiration:
+* [A perfect http server by Jeroen is at the background](https://github.com/Spritetm)
+* Unfortunately I can't mention the author of javascript example..
 
 Briefly, it's about embedded ESP8266 + html with javascript + websocket.
 
