@@ -15,7 +15,7 @@ Activities were held in late 2016 / early 2017 with the intention to amuse and i
 ### Mechanical, OpenSCAD
 Conventional 9g servos were modified to enable 360 degree rotation and imprinted into 3d model.
 
-Enormous amount of time was spent to tune various 3d models with my imperfect printer, some are git-ed, other lost.
+Enormous amount of time was spent to tune various 3d models with my imperfect printer, some of them are git-ed, other lost.
 
 Operates with 4 AAA rechargeable batteries. 
 
