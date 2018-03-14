@@ -12,6 +12,19 @@ As an example, used to animate 60122 Lego kit. [It works](https://drive.google.c
 
 [They call it BOM](https://drive.google.com/open?id=1tYXijh2lEjUKmILAgsS0BD3oJTRqAwST)
 
+Unfortunately sch and pcb files were lost during HDD crash (with both home and git folders)
+
+ESP-03 is connected as follows:
+GND  -> GPIO15, GND
+3.3V -> CH_PD, VCC
+PWM0 -> GPIO12
+PWM1 -> GPIO13
+PWM2 -> GPIO14
+RX,TX -> URXD,UTXD (for flashing)
+FLASH -> GPIO0 (for flashing)
+
+[Board photo, to verify](https://drive.google.com/open?id=1puKX1zOLJ0-56NptZgCQrLKyor1p04Q2)
+
 ### Mechanical, OpenSCAD
 Conventional 9g servos were modified to enable 360 degree rotation and imprinted into 3d model.
 
