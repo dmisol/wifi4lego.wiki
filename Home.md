@@ -3,7 +3,7 @@ Hi
 Activities were held in late 2016 / early 2017 with the intention to amuse and involve my younger child. PCB layout makes Mike proud )
 
 ### Video!
-[It works](https://drive.google.com/open?id=0B4U9DwsV1R8dekFYT3lqWlJ2TWM)
+As an example, used to animate 60122 Lego kit. [It works](https://drive.google.com/open?id=0B4U9DwsV1R8dekFYT3lqWlJ2TWM)
 
 ### Schematics is done in Eagle, it is really trivial:
 * ESP 8266 module, "ESP-03"
@@ -24,7 +24,7 @@ Sources of inspiration:
 * [A perfect http server by Jeroen](https://github.com/Spritetm)
 * Unfortunately I can't mention the author of javascript example..
 
-Briefly, it's about embedded ESP8266 + html with javascript + websocket.
+Briefly, it's about embedded ESP8266 (WiFi AP with Web server) + html and javascript + websocket.
 
 No need to setup any Android/IOS app
 
