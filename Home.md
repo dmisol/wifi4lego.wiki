@@ -23,7 +23,7 @@ ESP-03 is connected as follows:
 * RX,TX -> URXD,UTXD (for flashing)
 * FLASH -> GPIO0 (for flashing)
 
-[Board photo, to verify](https://drive.google.com/open?id=1puKX1zOLJ0-56NptZgCQrLKyor1p04Q2)
+[Photo, to verify](https://drive.google.com/open?id=1puKX1zOLJ0-56NptZgCQrLKyor1p04Q2)
 
 ### Mechanical, OpenSCAD
 Conventional 9g servos were modified to enable 360 degree rotation and imprinted into 3d model.
