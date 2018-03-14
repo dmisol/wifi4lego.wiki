@@ -23,7 +23,8 @@ Some are git-ed, other lost.
 [A perfect http server by Jeroen is at the background](https://github.com/Spritetm)
 Unfortunately I can't mention the author of javascript example..
 
-Briefly, it's about embedded ESP8266 + html with javascript + websocket
+Briefly, it's about embedded ESP8266 + html with javascript + websocket.
+No need to setup any Android/IOS app
   
 
 
