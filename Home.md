@@ -21,7 +21,7 @@ Some are git-ed, other lost.
 
 ### Finally, the software!
 Sources of inspiration:
-* [A perfect http server by Jeroen is at the background](https://github.com/Spritetm)
+* [A perfect http server by Jeroen](https://github.com/Spritetm)
 * Unfortunately I can't mention the author of javascript example..
 
 Briefly, it's about embedded ESP8266 + html with javascript + websocket.
