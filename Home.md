@@ -9,7 +9,7 @@ Schematics is done in Eagle, it is really trivial:
 * DC/DC module, so-called "mini-360" from a well-known store (either tune it for 3.3V output or replace variable resistor with 2.2k)
 * switch and 3 PWM outputs to servo's
 
-![They call it BOM](https://drive.google.com/open?id=1tYXijh2lEjUKmILAgsS0BD3oJTRqAwST)
+[They call it BOM](https://drive.google.com/open?id=1tYXijh2lEjUKmILAgsS0BD3oJTRqAwST)
 
 
 Conventional 9g servos were modified to enable 360 degree rotation and imprinted into 3d model.
