@@ -3,7 +3,7 @@ Hi
 Activities were held in late 2016 / early 2017 with the intention to amuse and involve my younger child. PCB layout makes Mike proud )
 
 ### Video!
-As an example, used to animate 60122 Lego kit. [It works](https://drive.google.com/open?id=0B4U9DwsV1R8dekFYT3lqWlJ2TWM)
+As an example, used to animate 60122 Lego kit. [It works](https://www.youtube.com/watch?v=MAUpQUcOdRM)
 
 ### Schematics is done in Eagle, it is really trivial:
 * ESP 8266 module, "ESP-03"
